@@ -24,13 +24,13 @@ Open the app directly in your browser: [Live Demo](https://fitria-lm.github.io/q
 1. Clone this repository:
    ```bash
    git clone https://github.com/fitria-lm/qr-code-generator.git
-   cd qr-generator
+   cd qr-code-generator
    ```
 2. Open `index.html` in your browser.
 No installation or build step is needed. An internet connection is required on first load because the QR library comes from a CDN. To use it offline, download `qrcode.min.js`, put it in the project folder, and change the `src` in `index.html` to point to it.
 
 ## License
-This project is licensed under the MIT License - see the LICENSE file for detai
----
+This project is licensed under the MIT License - see the LICENSE file for details.
+
 **Developed by:** Fitria LM  
 **Build Date:** 5 December 2026
