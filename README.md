@@ -19,7 +19,7 @@ A simple web app that turns any link or text into a QR code. Paste a URL, press 
 
 ## Interface
 
-![Preview](screenshots/preview.png)
+![Preview](screenshots/preview-qr-code-generator.png)
 
 ## How to Run
 
