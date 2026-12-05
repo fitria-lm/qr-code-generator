@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Link ke QR Code</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Link ke QR Code</h1>
+    <p class="sub">Tempel link, tekan tombol, QR langsung jadi.</p>
+
+    <div class="card">
+      <label for="url">Link atau teks</label>
+      <input id="url" type="text" inputmode="url" placeholder="https://contoh.com" autocomplete="off">
+
+      <div class="row">
+        <select id="size" aria-label="Ukuran">
+          <option value="200">Kecil (200px)</option>
+          <option value="260" selected>Sedang (260px)</option>
+          <option value="320">Besar (320px)</option>
+          <option value="480">Sangat besar (480px)</option>
+        </select>
+        <select id="level" aria-label="Koreksi error">
+          <option value="L">Koreksi rendah</option>
+          <option value="M" selected>Koreksi sedang</option>
+          <option value="H">Koreksi tinggi</option>
+        </select>
+      </div>
+
+      <button id="go" type="button" class="primary">Buat QR Code</button>
+      <p class="err" id="err" hidden></p>
+
+      <div id="out" hidden>
+        <div id="qrbox"></div>
+        <div class="row">
+          <select id="format" aria-label="Format gambar">
+            <option value="png" selected>PNG</option>
+            <option value="jpeg">JPG</option>
+          </select>
+          <button id="dl" type="button" class="primary">Download gambar</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
