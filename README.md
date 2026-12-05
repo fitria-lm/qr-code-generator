@@ -19,21 +19,19 @@ A simple web app that turns any link or text into a QR code. Paste a URL, press 
 
 ## Interface
 
-| Light Theme | Dark Theme |
-|-------------|------------|
-| ![Light Theme](screenshots/light_theme.png) | ![Dark Theme](screenshots/dark_theme.png) |
+![Preview](screenshots/preview.png)
 
 ## How to Run
 
 ### Option 1: Open the Live Demo
 
-Open the app directly in your browser: [Live Demo](https://fitria-lm.github.io/qr-generator/)
+Open the app directly in your browser: [Live Demo](https://fitria-lm.github.io/qr-code-generator/)
 
 ### Option 2: Run from Source
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/fitria-lm/qr-generator.git
+   git clone https://github.com/fitria-lm/qr-code-generator.git
    cd qr-generator
    ```
 2. Open `index.html` in your browser.
@@ -56,5 +54,5 @@ This project is licensed under the MIT License.
 
 ---
 
-**Developed by:** Fitria LM
+**Developed by:** Fitria LM 
 **Build Date:** 5 December 2026
